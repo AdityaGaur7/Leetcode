@@ -19,4 +19,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0198-house-robber](https://github.com/AdityaGaur7/Leetcode/tree/main/0198-house-robber/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3870-count-commas-in-range](https://github.com/AdityaGaur7/Leetcode/tree/main/3870-count-commas-in-range/) | Easy |
 <!---LeetCode Topics End-->
